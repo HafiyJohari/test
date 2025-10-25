@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hafiy Johari — Landing</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  html,body {margin:0;height:100%;background:#000;color:#fff;font-family:Inter,system-ui,sans-serif}
+  .hero {position:relative;height:100vh;overflow:hidden;display:grid;place-items:center}
+  video.bg {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+            filter:brightness(.55) contrast(1.08) saturate(1.08)}
+  .overlay {position:relative;text-align:center;padding:20px}
+  h1 {margin:0;font-size:clamp(40px,9vw,100px);font-weight:900;text-shadow:0 0 24px rgba(0,0,0,.55)}
+  p  {margin:12px 0 0;font-size:clamp(16px,2vw,22px);opacity:.9}
+  .btn {margin-top:28px;display:inline-block;padding:12px 22px;border-radius:12px;
+        border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.12);
+        color:#fff;text-decoration:none}
+  .btn:hover{background:rgba(255,255,255,.22)}
+  footer {position:absolute;bottom:16px;width:100%;text-align:center;font-size:14px;opacity:.6}
+</style>
+</head>
+<body>
+<section class="hero">
+  <video class="bg" autoplay muted loop playsinline>
+    <source src="Kotak_1.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay">
+    <h1>Hafiy Johari</h1>
+    <p>Graphic Designer & Creative Explorer</p>
+    <a href="#work" class="btn">View Portfolio ↓</a>
+  </div>
+
+  <footer>© <script>document.write(new Date().getFullYear())</script> Hafiy Johari</footer>
+</section>
+</body>
+</html>
